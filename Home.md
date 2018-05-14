@@ -12,7 +12,7 @@ The current goals are:
 * Namespace (or Struct) _D2Q9_ lattice -----done!
 * _Node _class -----done!
 * Bounce-Back via _mirror_ function in _Node_ class ----- done!
-* _Subdomain _class -----done!
+* _Subdomain_ class -----done!
 * Serial D2Q9 stream -----done!
 * BGK collision -----done!
 * MPI-Parallel D2Q9 stream ----- testing!
