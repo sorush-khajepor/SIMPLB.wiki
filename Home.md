@@ -15,7 +15,7 @@ The current goals are:
 * _Subdomain_ class -----done!
 * Serial D2Q9 stream -----done!
 * BGK collision -----done!
-* MPI-Parallel D2Q9 stream ----- testing!
+* MPI-Parallel D2Q9 stream ----- testing...
 * Node-Collision connection -----
 * BGK collision + Force -----
 * Running Serial Poiseuille flow -----
