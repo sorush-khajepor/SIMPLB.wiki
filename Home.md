@@ -10,7 +10,7 @@ Even addition of a function is highly appreciated and your name will be on this 
 The current goals are:
 
 * Namespace (or Struct) _D2Q9_ lattice -----done!
-* _Node _class -----done!
+* _Node_ class -----done!
 * Bounce-Back via _mirror_ function in _Node_ class ----- done!
 * _Subdomain_ class -----done!
 * Serial D2Q9 stream -----done!
@@ -18,8 +18,8 @@ The current goals are:
 * MPI-Parallel D2Q9 stream ----- testing...
 * Node-Collision connection -----
 * BGK collision + Force -----
-* Running Serial Poiseuille flow -----
-* Running Parallel Poiseuille flow -----
-* Adding Shan-Chen model (single-phase) -----
-* Adding Multipseudopotential Scheme -----
-* Adding Zou-He Velocity boundary condition -----
+* Serial Poiseuille flow -----
+* Parallel Poiseuille flow -----
+* Shan-Chen model (single-phase) -----
+* Multipseudopotential Scheme -----
+* Zou-He Velocity boundary condition -----
