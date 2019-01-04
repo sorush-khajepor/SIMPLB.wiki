@@ -1,10 +1,10 @@
-# Welcome to the SIMPLB wiki!
+# Welcome to the SIMPLB wiki! (The main developer is not currently work on this project, feel free to continue their work.)
 
 ## Intro
 SIMPLB is a simple, accurate, and object-oriented lattice Boltzmann code for researchers. Generally, simplicity is prefered over performance. Therefore, new idea's can be implemented easily. The core of the code is kept easy-to-understand, brief, and accurate. I validate each part and upload them. The current focus is on multiphase pseudopotential (Shan-Chen) lattice Boltzmann. However, it is open for any development. 
 
 ### Contribution 
-Even addition of a function is highly appreciated. 
+Through pull request, even the addition of a function is highly appreciated. 
 
 ### Progress and Goals
 The current goals are:
